@@ -69,7 +69,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
 
     [_fun_pad] = ARSENIK_LAYOUT(
         KC_F1, KC_F2,  KC_F3,  KC_F4,  XX,      XX, XX,      XX,      XX,      XX,
-        KC_F5, KC_F6,  KC_F7,  KC_F8,  XX,      XX, KC_LCTL, KC_LALT, KC_LGUI, __,
+        KC_F5, KC_F6,  KC_F7,  KC_F8,  XX,      XX, KC_LALT, KC_LCTL, KC_LSFT, __,
         KC_F9, KC_F10, KC_F11, KC_F12, XX,      XX, XX,      XX,      XX,      XX,
                       LAFAYETTE,   KC_SPC,      KC_SPC,   LAFAYETTE
     ),
