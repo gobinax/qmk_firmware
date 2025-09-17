@@ -54,7 +54,7 @@
 // can pick and choose them by (un)commenting the different `#define`
 // declarations.
 
-#define ARSENIK_ENABLE_LAFAYETTE_LAYER
+//#define ARSENIK_ENABLE_LAFAYETTE_LAYER
 /* When active, gives access to the programming symbols layer used by layouts
  * like Ergo‑L and all of the "Lafayette" familly of layouts (it’s their AltGr
  * layer). The definition of this layer depends on the keyboard layout you are
@@ -92,7 +92,7 @@
  * (Prevents using `ARSENIK_ENABLE_SELENIUM_VARIANT`)
  */
 
-// #define ARSENIK_ENABLE_SELENIUM_VARIANT
+#define ARSENIK_ENABLE_SELENIUM_VARIANT
 /* Most ergonomic keyboards have at least 4 comfortable thumb keys keys (so 2
  * per thumb). Selenium is a variant of Arsenik made to fit on 34 keys keyboard
  * to take advantage of the extra thumb key. It does it by splitting the numbers
