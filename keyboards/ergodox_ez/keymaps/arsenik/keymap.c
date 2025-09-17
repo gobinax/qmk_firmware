@@ -54,9 +54,9 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     ),
 
     [_vim_nav] = ARSENIK_LAYOUT(
-        MO(_num_nav), C(AS(T)), KC_WBAK,   KC_WFWD,  XX,      KC_HOME,  KC_PGDN,  KC_PGUP, KC_END,  G(AS(P)),
-        C(AS(A)),     C(AS(S)), S(KC_TAB), KC_TAB,   XX,      KC_LEFT,  KC_DOWN,  KC_UP,   KC_RGHT, MO(_fun_pad),
-        C(AS(Z)),     C(AS(X)), C(AS(C)),  C(AS(V)), XX,      KC_WH_L,  KC_WH_D,  KC_WH_U, KC_WH_R, XX,
+        MO(_num_nav), C(AS(T)), KC_WBAK,   KC_WFWD,  XX,      XX,       KC_HOME,  KC_PGUP, KC_PGDN, KC_END,
+        C(AS(A)),     C(AS(S)), S(KC_TAB), KC_TAB,   XX,      XX,       KC_LEFT,  KC_UP,   KC_DOWN, KC_RGHT,
+        C(AS(Z)),     C(AS(X)), C(AS(C)),  C(AS(V)), XX,      KC_WH_L,  KC_WH_D,  KC_WH_U, KC_WH_R, MO(_fun_pad),
                                            KC_DEL,   __,      __,   KC_ESC
     ),
 
