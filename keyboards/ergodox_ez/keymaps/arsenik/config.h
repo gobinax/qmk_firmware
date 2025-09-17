@@ -102,14 +102,14 @@
  * Selenium: LSFT_T(KC_ESC) LT(_num_row, KC_BSPC) LT(_vim_nav, KC_SPC) RALT_T(KC_ENT)
  */
 
-// #define SELENIUM_LEFT_HAND_SPACE
+ #define SELENIUM_LEFT_HAND_SPACE
 /* Swaps around the backspace and space keycodes, for people who prefer using
  * their left thunb for the space bar.
  *
  * (Requires `ARSENIK_ENABLE_SELENIUM_VARIANT`)
  */
 
-#define SELENIUM_RESTORE_SPACE
+//#define SELENIUM_RESTORE_SPACE
 /* Having Space accessible to only one thumb may create some problems, especially
  * when trying to type Shift + Space or Lafayette / AltGr + Space (depending if
  * your space key is on your left or right hand). When active, backspace gets
