@@ -1,10 +1,33 @@
 #include QMK_KEYBOARD_H
 #include "version.h"
 
+#define XXX KC_NO
+#define _____ KC_TRNS
+
+#define LAYOUT_ergodox_3x5( \
+k11,k12,k13,k14,k15,k16,k17,k18,k19,k10,\
+k21,k22,k23,k24,k25,k26,k27,k28,k29,k20,\
+k31,k32,k33,k34,k35,k36,k37,k38,k39,k30,\
+k01,k02,k03,k04\
+) LAYOUT_ergodox_pretty( \
+XXX,XXX,XXX,XXX,XXX,XXX,XXX,XXX,XXX,XXX,XXX,XXX,XXX,XXX, \
+XXX,k11,k12,k13,k14,k15,XXX,XXX,k16,k17,k18,k19,k10,XXX, \
+XXX,k21,k22,k23,k24,k25,        k26,k27,k28,k29,k20,XXX, \
+XXX,k31,k32,k33,k34,k35,XXX,XXX,k36,k37,k38,k39,k30,XXX, \
+    XXX,XXX,XXX,XXX,XXX,        XXX,XXX,XXX,XXX,XXX, \
+            XXX,XXX,XXX,        XXX,XXX,XXX, \
+            k01,k02,XXX,        XXX,k03,k04 \
+)
+
+
 enum layers {
-    BASE,  // default layer
-    SYMB,  // symbols
-    MDIA,  // media keys
+    _base,  // default layer
+    _lafayette,
+    _num_row,
+    _vim_nav,
+    _fun_pad,
+    SYMB,
+    MDIA,
 };
 
 enum custom_keycodes {
@@ -30,37 +53,16 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
  *                                        ,-------------.       ,-------------.
  *                                        |      |      |       |      |        |
  *                                 ,------|------|------|       |------+--------+------.
- *                                 |      |      |      |       |      |        |      |
- *                                 | Space|Backsp|------|       |------|  Tab   |Enter |
- *                                 |      |ace   |      |       |      |        |      |
+ *                                 |      |      |      |       |      |Back    |      |
+ *                                 | Esc  | Space|------|       |------|space   |Enter |
+ *                                 |/Shift| /NAV |      |       |      | /NAV   |/AltGr|
  *                                 `--------------------'       `----------------------'
  */
-[BASE] = LAYOUT_ergodox_pretty(
-  // Fn row
-  KC_NO,   KC_NO,   KC_NO,   KC_NO,   KC_NO,   KC_NO,   KC_NO,
-  KC_NO,   KC_NO,   KC_NO,   KC_NO,   KC_NO,   KC_NO,   KC_NO,
-
-  // row 1
-  KC_NO,   KC_Q,    KC_W,    KC_E,    KC_R,    KC_T,    KC_NO,
-  KC_NO,   KC_Y,    KC_U,    KC_I,    KC_O,    KC_P,    KC_NO,
-
-  // row 2
-  KC_NO,   KC_A,  MT(MOD_LGUI,KC_S),  MT(MOD_LCTL,KC_D),  MT(MOD_LALT,KC_F),   KC_G,
-           KC_H,  MT(MOD_LALT,KC_J),  MT(MOD_RCTL,KC_K),  MT(MOD_RGUI,KC_L),   KC_SCLN,     KC_NO,
-
-  // row 3
-  KC_NO,   KC_Z,    KC_X,    KC_C,    KC_V,    KC_B,    KC_NO,
-  KC_NO,   KC_N,    KC_M,    KC_COMM, KC_DOT,  KC_SLSH, KC_NO,
-
-
-  // bottom extra row
-  KC_NO,   KC_NO,   KC_NO,   KC_NO,   KC_NO,
-  KC_NO,   KC_NO,   KC_NO,   KC_NO,   KC_NO,
-
-  // thumb cluster
-          KC_NO,   KC_NO,    KC_NO,   KC_NO,
-                   KC_NO,    KC_NO,
-  KC_SPC, KC_BSPC, KC_NO,    KC_NO,   KC_TAB, KC_ENT
+[_base] = LAYOUT_ergodox_3x5(
+KC_Q,  KC_W,         KC_E,         KC_R,         KC_T,      KC_Y,    KC_U,         KC_I,          KC_O,        KC_P,
+KC_A,  GUI_T(KC_S),  CTL_T(KC_D),  ALT_T(KC_F),  KC_G,      KC_H,    ALT_T(KC_J),  RCTL_T(KC_K),  RGUI(KC_L),  KC_SCLN,
+KC_Z,  KC_X,         KC_C,         KC_V,         KC_B,      KC_N,    KC_M,         KC_COMM,       KC_DOT,      KC_SLSH,
+                                 SFT_T(KC_ESC),  KC_SPC,    KC_BSPC, KC_ENT
 ),
 /* Keymap 1: Symbol Layer
  *
