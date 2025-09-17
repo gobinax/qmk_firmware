@@ -32,9 +32,9 @@ enum custom_keycodes {
 const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
 
     [_base] = ARSENIK_LAYOUT(
-        KC_Q, KC_W,  KC_E,  KC_R,  KC_T,            KC_Y, KC_U,  KC_I,    KC_O,   KC_P,
-        KC_A, KC_SS, KC_DD, KC_FF, KC_G,            KC_H, KC_JJ, KC_KK,   KC_LL,  KC_SCLN,
-        KC_Z, KC_X,  KC_C,  KC_V,  KC_B,            KC_N, KC_M,  KC_COMM, KC_DOT, KC_SLSH,
+        KC_Q,  KC_W,  KC_E,  KC_R,  KC_T,            KC_Y, KC_U,  KC_I,    KC_O,   KC_P,
+        KC_AA, KC_SS, KC_DD, KC_FF, KC_G,            KC_H, KC_JJ, KC_KK,   KC_LL,  KC_SCLNN,
+        KC_Z,  KC_X,  KC_C,  KC_V,  KC_B,            KC_N, KC_M,  KC_COMM, KC_DOT, KC_SLSH,
                AS_TL_TUCK,   AS_TL_HOME,            AS_TR_HOME,   AS_TR_TUCK
     ),
 

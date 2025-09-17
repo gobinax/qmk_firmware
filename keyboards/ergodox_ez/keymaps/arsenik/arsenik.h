@@ -36,12 +36,14 @@
 #endif
 
 #ifdef ARSENIK_ENABLE_HRM
+#    define KC_AA LSFT_T(KC_A)
 #    define KC_SS _GUI_T(KC_S)
 #    define KC_DD _CTL_T(KC_D)
 #    define KC_FF _ALT_T(KC_F)
 #    define KC_JJ _ALT_T(KC_J)
 #    define KC_KK _CTL_T(KC_K)
 #    define KC_LL _GUI_T(KC_L)
+#    define KC_SCLNN RSFT_T(KC_SCLN)
 #else
 #    define KC_SS KC_S
 #    define KC_DD KC_D
