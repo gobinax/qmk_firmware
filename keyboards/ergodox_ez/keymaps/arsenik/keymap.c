@@ -22,7 +22,7 @@ enum custom_keycodes {
 const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     [_base] = ARSENIK_LAYOUT(
         EL_Q,      EL_C,      EL_O,        EL_P,      EL_W,            EL_J,   EL_M,       EL_D,        EL_ODK,     EL_Y,
-        G_T(EL_A), A_T(EL_S), C_T(EL_E),   S_T(EL_N), EL_F,            EL_L,   RS_T(EL_R), RC_T(EL_T),  A_T(EL_I),  RG_T(EL_U),
+        G_T(EL_A), A_T(EL_S), C_T(EL_E),   S_T(EL_N), EL_F,            EL_L,   RS_T(EL_R), RC_T(EL_T),  A_T(EL_I),  EL_U,
         EL_Z,      EL_X,      EL_MINS,     EL_V,      EL_B,            EL_DOT, EL_H,       EL_G,        EL_COMM,    EL_K,
                               S_T(KC_ESC),   NAV_T(KC_SPC),            NAV_T(KC_BSPC),  SYM_T(KC_ENT)
     ),
@@ -42,8 +42,8 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
 //    ),
 
     [_num_nav] = ARSENIK_LAYOUT(
-        KC_TAB,    KC_HOME,       KC_UP,         KC_END,        KC_PGUP,         EL_SLSH,    EL_7,         EL_8,        EL_9,        XX,
-        S(KC_TAB), A_T(KC_LEFT),  C_T(KC_DOWN),  S_T(KC_RGHT),  KC_PGDN,         EL_MINS,    S_T(EL_4),    C_T(EL_5),   A_T(EL_6),   EL_0,
+        S(KC_TAB), KC_HOME,       KC_UP,         KC_END,        KC_PGUP,         EL_SLSH,    EL_7,         EL_8,        EL_9,        XX,
+        KC_TAB,    A_T(KC_LEFT),  C_T(KC_DOWN),  S_T(KC_RGHT),  KC_PGDN,         EL_MINS,    S_T(EL_4),    C_T(EL_5),   A_T(EL_6),   EL_0,
         C(EL_Z),   C(EL_X),       C(EL_C),       C(EL_V),       KC_INS ,         EL_COMM,    EL_1,         EL_2,        EL_3,        EL_DOT,
                                                     __,   NUM_T(KC_SPC),         NUM_T(KC_DEL), FUN_T(KC_ENT)
     ),
